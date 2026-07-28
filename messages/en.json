@@ -1,0 +1,1042 @@
+{
+  "nav": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "examples": "Examples",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "signIn": "Sign In",
+    "startBuilding": "Start Building"
+  },
+  "footer": {
+    "tagline": "Turn any idea into a production-ready website in under 60 seconds.",
+    "productHeading": "Product",
+    "resourcesHeading": "Resources",
+    "companyHeading": "Company",
+    "copyright": "© 2024 HotCode. All rights reserved."
+  },
+  "hero": [
+    {
+      "type": "badge",
+      "text": "Powered by GPT-4o"
+    },
+    {
+      "type": "headline",
+      "text": "Build production-ready websites in under 60 seconds"
+    },
+    {
+      "type": "subheadline",
+      "text": "Describe your idea in plain English and watch HotCode Builder's AI generate a fully functional, export-ready Next.js site — no coding required."
+    },
+    {
+      "type": "cta-primary",
+      "text": "Start Generating"
+    },
+    {
+      "type": "cta-secondary",
+      "text": "Example Projects"
+    },
+    {
+      "type": "stat",
+      "value": "10K+",
+      "label": "Websites Built"
+    },
+    {
+      "type": "stat",
+      "value": "<60s",
+      "label": "Average Build Time"
+    },
+    {
+      "type": "stat",
+      "value": "100%",
+      "label": "Production Ready"
+    },
+    {
+      "type": "stat",
+      "value": "Free",
+      "label": "To Get Started"
+    }
+  ],
+  "features-grid": [
+    {
+      "title": "AI-Powered",
+      "badge": "GPT-4o",
+      "badgeLabel": "Powered by",
+      "description": "Your prompt becomes a complete, structured website in seconds. Our AI understands layout, content hierarchy, and design intent without any templates."
+    },
+    {
+      "title": "Production Code",
+      "badge": "TypeScript",
+      "badgeLabel": "Always typed",
+      "description": "Every site is generated as clean, typed TypeScript with best practices baked in. No spaghetti code, no tech debt — just maintainable output."
+    },
+    {
+      "title": "Live Preview",
+      "badge": "Instant",
+      "badgeLabel": "Rendering",
+      "description": "See your site render in real time as the AI builds it. Tweak your prompt and watch changes reflect immediately in the preview pane."
+    },
+    {
+      "title": "Full Stack",
+      "badge": "Next.JS",
+      "badgeLabel": "Built with",
+      "description": "Generated projects use the Next.js 14 App Router with server components, API routes, and optimized image handling out of the box."
+    },
+    {
+      "title": "Export Ready",
+      "badge": "One click",
+      "badgeLabel": "Export",
+      "description": "Download a production-grade ZIP or push directly to GitHub. Your project is deployment-ready for Vercel, Netlify, or any Node host."
+    },
+    {
+      "title": "Lightning Fast",
+      "badge": "< 60s",
+      "badgeLabel": "Build time",
+      "description": "From blank prompt to complete site in under a minute. Our parallel generation pipeline ensures you never wait more than 60 seconds."
+    }
+  ],
+  "how-it-works": [
+    {
+      "number": "01",
+      "title": "Describe your vision",
+      "description": "Type a plain-English description of your website: its purpose, style, pages, and any specific features. The more detail you give, the closer the first draft is to perfect."
+    },
+    {
+      "number": "02",
+      "title": "AI generates your site",
+      "description": "Our GPT-4o pipeline architects the component tree, writes TypeScript, applies Tailwind styles, and wires up routing — all in under 60 seconds. Watch it build live."
+    },
+    {
+      "number": "03",
+      "title": "Export & deploy",
+      "description": "Download your complete Next.js project or push it straight to GitHub with one click. Deploy to Vercel in seconds and share your live URL with the world."
+    }
+  ],
+  "examples-carousel": [
+    {
+      "title": "SaaS Landing Page",
+      "description": "A sleek B2B SaaS product page with hero, feature grid, pricing table, and testimonials.",
+      "time": "Built in 48 seconds",
+      "image": "/images/saas-landing-page-example.jpg"
+    },
+    {
+      "title": "Portfolio Site",
+      "description": "A minimal creative portfolio for a UX designer with project cards, about section, and contact form.",
+      "time": "Built in 37 seconds",
+      "image": "/images/portfolio-site-example.jpg"
+    },
+    {
+      "title": "E-commerce Storefront",
+      "description": "A modern online shop with product grid, cart sidebar, and checkout flow.",
+      "time": "Built in 55 seconds",
+      "image": "/images/ecommerce-storefront-example.jpg"
+    },
+    {
+      "title": "Restaurant Website",
+      "description": "A warm, photo-forward restaurant site with menu, reservations CTA, and location map.",
+      "time": "Built in 41 seconds",
+      "image": "/images/restaurant-website-example.jpg"
+    },
+    {
+      "title": "Blog Platform",
+      "description": "A clean editorial blog with featured posts, category filters, and newsletter signup.",
+      "time": "Built in 44 seconds",
+      "image": "/images/blog-platform-example.jpg"
+    },
+    {
+      "title": "Agency Website",
+      "description": "A bold digital agency site with animated hero, services section, case studies, and team grid.",
+      "time": "Built in 52 seconds",
+      "image": "/images/agency-website-example.jpg"
+    }
+  ],
+  "video-tutorial": [
+    {
+      "type": "heading",
+      "text": "Learn how to use the builder"
+    },
+    {
+      "type": "body",
+      "text": "Watch our 3-minute walkthrough to see exactly how to go from a blank prompt to a fully deployed website. We cover prompt tips, live preview, export options, and deployment to Vercel."
+    },
+    {
+      "type": "duration",
+      "text": "3 min watch"
+    },
+    {
+      "type": "chapter",
+      "time": "0:00",
+      "title": "Writing your first prompt"
+    },
+    {
+      "type": "chapter",
+      "time": "1:10",
+      "title": "Navigating the live preview"
+    },
+    {
+      "type": "chapter",
+      "time": "2:05",
+      "title": "Exporting and deploying to Vercel"
+    }
+  ],
+  "pricing-preview": [
+    {
+      "tier": "Free",
+      "credits": "50 credits",
+      "price": "Free",
+      "priceNote": "forever",
+      "creditsNote": "50 credits / month",
+      "perCredit": "",
+      "features": [
+        "No credit card required",
+        "Live preview",
+        "Renews every month"
+      ],
+      "isPopular": false,
+      "cta": "Get started free"
+    },
+    {
+      "tier": "Starter",
+      "credits": "100 credits",
+      "price": "$10",
+      "priceNote": "one-time",
+      "creditsNote": "100 credits",
+      "perCredit": "~$0.100 / credit",
+      "features": [
+        "Full code export",
+        "Live preview",
+        "Credits never expire"
+      ],
+      "isPopular": false,
+      "cta": "Get 100 credits"
+    },
+    {
+      "tier": "Pro",
+      "credits": "250 credits",
+      "price": "$23",
+      "priceNote": "one-time",
+      "creditsNote": "250 credits",
+      "perCredit": "~$0.092 / credit",
+      "features": [
+        "Full code export",
+        "Live preview",
+        "Credits never expire"
+      ],
+      "isPopular": true,
+      "cta": "Get 250 credits"
+    },
+    {
+      "tier": "Scale",
+      "credits": "500 credits",
+      "price": "$42",
+      "priceNote": "one-time",
+      "creditsNote": "500 credits",
+      "perCredit": "~$0.084 / credit",
+      "features": [
+        "Full code export",
+        "Live preview",
+        "Credits never expire"
+      ],
+      "isPopular": false,
+      "cta": "Get 500 credits"
+    }
+  ],
+  "faq-preview": [
+    {
+      "question": "What is a credit and how is it used?",
+      "answer": "One credit equals one AI generation. Each time you submit a prompt and the builder produces a complete website, one credit is deducted from your balance."
+    },
+    {
+      "question": "Do unused credits expire?",
+      "answer": "Free plan credits reset monthly. Purchased credit packs never expire — they stay in your account until you use them."
+    },
+    {
+      "question": "What frameworks does the builder output?",
+      "answer": "All generated projects use Next.js 14 App Router with TypeScript and Tailwind CSS. You get a clean, production-grade codebase every time."
+    },
+    {
+      "question": "Can I edit the generated code?",
+      "answer": "Absolutely. Download the ZIP or push to GitHub and edit freely in your own IDE. The code is yours — no lock-in, no proprietary formats."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Every account starts with 50 free credits per month, no credit card required. Build up to 50 sites every month at no cost."
+    }
+  ],
+  "cta-banner": [
+    {
+      "type": "heading",
+      "text": "Ready to build your next website?"
+    },
+    {
+      "type": "body",
+      "text": "Join over 10,000 builders who've shipped production-ready sites in under a minute. Your first 50 generations are completely free."
+    },
+    {
+      "type": "cta",
+      "text": "Start Building — Free"
+    },
+    {
+      "type": "badge",
+      "text": "Start for free"
+    }
+  ],
+  "pricing-hero": [
+    {
+      "icon": "coin",
+      "text": "Credit-based — buy once, use anytime, credits never expire"
+    },
+    {
+      "icon": "bolt",
+      "text": "Instant access — start generating the moment your purchase clears"
+    },
+    {
+      "icon": "lock",
+      "text": "Secure checkout — powered by Stripe, no card stored on our servers"
+    }
+  ],
+  "pricing-cards": [
+    {
+      "tier": "Free",
+      "credits": "50 credits/month",
+      "price": "$0",
+      "priceNote": "Renews monthly automatically",
+      "perCredit": "",
+      "features": [
+        "GPT-4o generation",
+        "Live preview",
+        "TypeScript + Next.js export",
+        "Community support"
+      ],
+      "isPopular": false,
+      "cta": "Get Started Free"
+    },
+    {
+      "tier": "Starter",
+      "credits": "100 credits",
+      "price": "$10",
+      "priceNote": "one-time",
+      "perCredit": "~$0.10 per credit",
+      "features": [
+        "GPT-4o generation",
+        "Live preview",
+        "TypeScript + Next.js export",
+        "Email support"
+      ],
+      "isPopular": false,
+      "cta": "Buy 100 Credits"
+    },
+    {
+      "tier": "Pro",
+      "credits": "250 credits",
+      "price": "$23",
+      "priceNote": "one-time",
+      "perCredit": "~$0.09 per credit",
+      "features": [
+        "GPT-4o generation",
+        "Live preview",
+        "TypeScript + Next.js export",
+        "Priority email support",
+        "Advanced component library"
+      ],
+      "isPopular": true,
+      "cta": "Buy 250 Credits"
+    },
+    {
+      "tier": "Studio",
+      "credits": "500 credits",
+      "price": "$42",
+      "priceNote": "one-time",
+      "perCredit": "~$0.08 per credit",
+      "features": [
+        "GPT-4o generation",
+        "Live preview",
+        "TypeScript + Next.js export",
+        "Priority support + Slack access",
+        "Advanced component library",
+        "Custom domain export"
+      ],
+      "isPopular": false,
+      "cta": "Buy 500 Credits"
+    }
+  ],
+  "feature-comparison": [
+    {
+      "feature": "GPT-4o AI Generation",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Live Preview (instant render)",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "TypeScript + Next.js 14 Export",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Tailwind CSS styling",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Responsive mobile layout",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "One-click ZIP download",
+      "free": true,
+      "starter": true,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Advanced component library",
+      "free": false,
+      "starter": false,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Framer Motion animations",
+      "free": false,
+      "starter": false,
+      "pro": true,
+      "studio": true
+    },
+    {
+      "feature": "Custom domain export config",
+      "free": false,
+      "starter": false,
+      "pro": false,
+      "studio": true
+    },
+    {
+      "feature": "API access (programmatic generation)",
+      "free": false,
+      "starter": false,
+      "pro": false,
+      "studio": true
+    },
+    {
+      "feature": "Priority support + Slack channel",
+      "free": false,
+      "starter": false,
+      "pro": false,
+      "studio": true
+    },
+    {
+      "feature": "Credits per period",
+      "free": "50/month",
+      "starter": "100 one-time",
+      "pro": "250 one-time",
+      "studio": "500 one-time"
+    },
+    {
+      "feature": "Cost per credit",
+      "free": "Free",
+      "starter": "~$0.10",
+      "pro": "~$0.09",
+      "studio": "~$0.08"
+    },
+    {
+      "feature": "Support level",
+      "free": "Community",
+      "starter": "Email",
+      "pro": "Priority email",
+      "studio": "Priority + Slack"
+    }
+  ],
+  "faq-section": [
+    {
+      "question": "What counts as one credit?",
+      "answer": "One credit = one full website generation. Regenerating a section or tweaking the prompt on an existing project does not consume an additional credit."
+    },
+    {
+      "question": "Do credits expire?",
+      "answer": "Free plan credits reset every calendar month. All purchased credit packs (Starter, Pro, Studio) never expire — use them at your own pace."
+    },
+    {
+      "question": "Can I buy more than one pack?",
+      "answer": "Absolutely. Credits stack. Buy a Pro pack now and a Studio pack later; they all live in the same balance."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit and debit cards (Visa, Mastercard, Amex) via Stripe. Apple Pay and Google Pay are supported at checkout."
+    },
+    {
+      "question": "Is there a refund policy?",
+      "answer": "Unused credits from a paid pack can be refunded within 14 days of purchase, provided fewer than 10 credits have been consumed from that pack."
+    },
+    {
+      "question": "Can I upgrade mid-pack?",
+      "answer": "Yes. Your remaining credits carry over when you purchase a new pack — nothing is lost."
+    },
+    {
+      "question": "Do you offer team or agency plans?",
+      "answer": "We're working on team workspaces. In the meantime, contact us at support@hotcode.ai and we'll set up a custom arrangement."
+    },
+    {
+      "question": "Is the Free plan really free forever?",
+      "answer": "Yes. 50 credits refresh every month, no credit card required. We'll always keep a free tier."
+    }
+  ],
+  "examples-hero": {
+    "heading": "See What AI Can Build",
+    "body": "Browse a curated gallery of real websites generated by Builder — from sleek SaaS landing pages to full-stack e-commerce storefronts. Every project was created in under 60 seconds with a single prompt.",
+    "cta": "Start Building Your Own"
+  },
+  "examples-gallery": [
+    {
+      "title": "SaaS Landing Page",
+      "subtitle": "NovaDash Analytics",
+      "description": "A dark-mode SaaS dashboard landing page with animated metric counters, feature grid, and a gradient hero.",
+      "prompt": "Build a modern analytics SaaS homepage with dark theme.",
+      "category": "SaaS",
+      "image": "/images/novedash-analytics-saas-landing.jpg"
+    },
+    {
+      "title": "E-Commerce Store",
+      "subtitle": "Bloom & Co. Florals",
+      "description": "A pastel-toned online flower shop with product grid, cart sidebar, and seasonal banner.",
+      "prompt": "Create a floral e-commerce store with soft pink branding.",
+      "category": "E-Commerce",
+      "image": "/images/bloom-co-florals-ecommerce.jpg"
+    },
+    {
+      "title": "Portfolio",
+      "subtitle": "Alex Rivera, Photographer",
+      "description": "A full-screen image-led portfolio with lightbox gallery, about section, and contact form.",
+      "prompt": "Design a minimalist photographer portfolio with full-bleed images.",
+      "category": "Portfolio",
+      "image": "/images/alex-rivera-photographer-portfolio.jpg"
+    },
+    {
+      "title": "Restaurant Website",
+      "subtitle": "Ember & Oak Grill",
+      "description": "A warm, rustic restaurant site with menu accordion, reservation form, and location map embed.",
+      "prompt": "Build a restaurant website for a steakhouse with online reservations.",
+      "category": "Restaurant",
+      "image": "/images/ember-oak-grill-restaurant.jpg"
+    },
+    {
+      "title": "Agency Website",
+      "subtitle": "Pixel Forge Studio",
+      "description": "A bold creative agency site with animated hero text, case studies grid, and team bios.",
+      "prompt": "Create a creative agency website with motion-heavy hero and portfolio.",
+      "category": "Agency",
+      "image": "/images/pixel-forge-studio-agency.jpg"
+    },
+    {
+      "title": "Blog",
+      "subtitle": "The Quiet Stack",
+      "description": "A clean developer blog with syntax-highlighted code snippets, tag filtering, and newsletter signup.",
+      "prompt": "Build a developer blog with dark code blocks and tag-based filtering.",
+      "category": "Blog",
+      "image": "/images/the-quiet-stack-developer-blog.jpg"
+    },
+    {
+      "title": "Startup Landing Page",
+      "subtitle": "Orbitly",
+      "description": "A space-themed B2B startup page with animated starfield hero, pricing table, and investor logos.",
+      "prompt": "Design a startup landing page with a space aesthetic and pricing section.",
+      "category": "Startup",
+      "image": "/images/orbitly-startup-landing-page.jpg"
+    },
+    {
+      "title": "Non-Profit",
+      "subtitle": "GreenRoot Foundation",
+      "description": "An accessible, high-contrast charity site with donation CTA, impact stats, and volunteer signup.",
+      "prompt": "Build a non-profit website focused on environmental causes with donation flow.",
+      "category": "Non-Profit",
+      "image": "/images/greenroot-foundation-nonprofit.jpg"
+    },
+    {
+      "title": "Event Page",
+      "subtitle": "Nexus Dev Summit 2025",
+      "description": "A conference landing page with countdown timer, speaker cards, schedule accordion, and ticket CTA.",
+      "prompt": "Create a tech conference event page with speaker lineup and ticket purchase.",
+      "category": "Event",
+      "image": "/images/nexus-dev-summit-2025-event.jpg"
+    },
+    {
+      "title": "Mobile App Landing",
+      "subtitle": "Focusly",
+      "description": "A productivity app landing page with phone mockup carousel, feature highlights, and App Store / Google Play CTAs.",
+      "prompt": "Design a mobile app landing page for a focus and productivity tool.",
+      "category": "App",
+      "image": "/images/focusly-mobile-app-landing.jpg"
+    },
+    {
+      "title": "Real Estate",
+      "subtitle": "Meridian Homes",
+      "description": "A property listing site with search filters, map view toggle, and featured listing cards.",
+      "prompt": "Build a real estate website with property listings and map integration.",
+      "category": "Real Estate",
+      "image": "/images/meridian-homes-real-estate.jpg"
+    },
+    {
+      "title": "Fitness Studio",
+      "subtitle": "IronWave Gym",
+      "description": "An energetic gym site with class schedule table, trainer profiles, and membership pricing cards.",
+      "prompt": "Create a fitness studio website with class timetable and membership plans.",
+      "category": "Fitness",
+      "image": "/images/ironwave-gym-fitness-studio.jpg"
+    }
+  ],
+  "featured-projects": [
+    {
+      "title": "NovaDash Analytics",
+      "category": "SaaS",
+      "description": "Full Next.js 14 app with animated dashboard hero, feature comparison table, testimonials carousel, and three-tier pricing.",
+      "time": "Built in 48 seconds",
+      "stack": "Next.js, TypeScript, Tailwind CSS, Framer Motion",
+      "image": "/images/novedash-analytics-featured-project.jpg"
+    },
+    {
+      "title": "Bloom & Co. Florals",
+      "category": "E-Commerce",
+      "description": "Shopify-style storefront with 24-product grid, category filtering, sticky cart drawer, and Stripe-ready checkout flow.",
+      "time": "Built in 55 seconds",
+      "stack": "Next.js, TypeScript, Tailwind CSS, Zustand",
+      "image": "/images/bloom-co-florals-featured-project.jpg"
+    },
+    {
+      "title": "Nexus Dev Summit 2025",
+      "category": "Event",
+      "description": "Conference page with live countdown, 12-speaker card grid, 3-day schedule accordion, sponsor logo strip, and Eventbrite-linked ticket CTA.",
+      "time": "Built in 41 seconds",
+      "stack": "Next.js, TypeScript, Tailwind CSS, date-fns",
+      "image": "/images/nexus-dev-summit-featured-project.jpg"
+    }
+  ],
+  "faq-hero": [
+    {
+      "type": "tip",
+      "text": "Browse the topics below or search for a specific question."
+    },
+    {
+      "type": "tip",
+      "text": "Can't find what you're looking for? Reach out to our team directly."
+    }
+  ],
+  "faq-accordion": [
+    {
+      "question": "What is Builder by HotCode?",
+      "answer": "Builder by HotCode is an AI-powered website generator that turns a plain-text description of your idea into a fully functional, production-ready Next.js site in under 60 seconds. No design skills or coding experience required."
+    },
+    {
+      "question": "How does the AI generate my website?",
+      "answer": "We use GPT-4o under the hood. You describe your site in natural language — its purpose, style, and features — and our AI writes clean TypeScript + Tailwind CSS code, wires up routing, and produces a live preview you can explore instantly."
+    },
+    {
+      "question": "What technologies does the generated code use?",
+      "answer": "Every site is scaffolded with Next.js 14 (App Router), TypeScript, and Tailwind CSS. The output is production-grade, fully typed, and ready to deploy on Vercel, Netlify, or any Node-compatible host."
+    },
+    {
+      "question": "Can I edit the generated code after export?",
+      "answer": "Absolutely. The exported project is a standard Next.js repository. Open it in VS Code, your favourite IDE, or any online editor — it's your code, no lock-in."
+    },
+    {
+      "question": "What are credits and how do they work?",
+      "answer": "Credits are the currency of Builder. Each generation consumes credits based on the complexity of your site. Free accounts receive 50 credits per month. You can top up at any time with our one-time credit packs starting at $10 for 100 credits."
+    },
+    {
+      "question": "Do unused credits roll over?",
+      "answer": "Monthly free credits reset at the start of each billing cycle and do not roll over. Purchased credit packs never expire and remain in your account until used."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Every account starts on the Free plan, which includes 50 credits per month — enough to generate and iterate on several projects at no cost. No credit card required to sign up."
+    },
+    {
+      "question": "How long does it take to generate a site?",
+      "answer": "Most sites are generated in under 60 seconds. More complex multi-page projects with custom components may take up to 90 seconds. You'll see a live progress indicator throughout."
+    },
+    {
+      "question": "Can I generate a full-stack site with a database?",
+      "answer": "Builder currently focuses on front-end and UI-layer generation with mock/static data. API route scaffolding and database schema generation are on our roadmap for Q3 2025."
+    },
+    {
+      "question": "What does 'Production Ready' mean?",
+      "answer": "Generated code follows best practices: semantic HTML, accessible components (WCAG AA), optimised images via next/image, proper metadata for SEO, and clean component architecture. It's not a prototype — it's deployable."
+    },
+    {
+      "question": "Can I use the generated sites commercially?",
+      "answer": "Yes. You own 100% of the code you generate. There are no royalties, attribution requirements, or usage restrictions. Build and ship whatever you like."
+    },
+    {
+      "question": "How do I deploy my generated site?",
+      "answer": "Export your project as a ZIP, push it to GitHub, and connect to Vercel or Netlify for one-click deployment. We include a README with step-by-step deployment instructions in every export."
+    },
+    {
+      "question": "Is my project data private?",
+      "answer": "Yes. Your prompts and generated projects are stored securely and are never shared with other users or used to train third-party models. You can delete your projects at any time from your dashboard."
+    },
+    {
+      "question": "Do you offer refunds on credit packs?",
+      "answer": "If you experience a technical issue that prevents a generation from completing, the credits are automatically refunded to your account. For other refund requests, contact our support team within 14 days of purchase."
+    },
+    {
+      "question": "Where can I get help if I'm stuck?",
+      "answer": "Check our Documentation and API Reference in the Resources section, browse the Examples gallery for inspiration, or reach out via the Contact Us page. We typically respond within one business day."
+    }
+  ],
+  "contact-hero": [
+    {
+      "icon": "tag",
+      "text": "Support — Get help with your projects and account"
+    },
+    {
+      "icon": "chat",
+      "text": "Sales — Explore team plans and volume credits"
+    },
+    {
+      "icon": "bug",
+      "text": "Bug Reports — Found something broken? Tell us everything"
+    }
+  ],
+  "contact-form": [
+    {
+      "type": "field",
+      "label": "Full Name",
+      "placeholder": "Your full name",
+      "inputType": "text",
+      "required": true
+    },
+    {
+      "type": "field",
+      "label": "Email Address",
+      "placeholder": "you@example.com",
+      "inputType": "email",
+      "required": true
+    },
+    {
+      "type": "field",
+      "label": "Subject",
+      "placeholder": "What's this about? (e.g. Billing question, Feature request, Bug report)",
+      "inputType": "text",
+      "required": true
+    },
+    {
+      "type": "textarea",
+      "label": "Message",
+      "placeholder": "Tell us as much as you'd like. The more detail you share, the faster we can help.",
+      "required": true
+    },
+    {
+      "type": "submit",
+      "text": "Send Message"
+    }
+  ],
+  "contact-info": [
+    {
+      "type": "email",
+      "label": "General inquiries",
+      "value": "hello@hotcode.ai",
+      "note": "For general inquiries and support"
+    },
+    {
+      "type": "email",
+      "label": "Billing",
+      "value": "billing@hotcode.ai",
+      "note": "For billing, credits, and plan questions"
+    },
+    {
+      "type": "hours",
+      "label": "Response time",
+      "value": "Within 1 business day",
+      "note": "Monday to Friday, 9 AM – 6 PM UTC"
+    },
+    {
+      "type": "social",
+      "label": "Twitter / X",
+      "value": "@HotCodeAI",
+      "href": "https://twitter.com/HotCodeAI",
+      "note": "Follow us for product updates and tips"
+    },
+    {
+      "type": "social",
+      "label": "GitHub",
+      "value": "github.com/hotcode-ai",
+      "href": "https://github.com/hotcode-ai",
+      "note": "Open issues, explore our public repos"
+    },
+    {
+      "type": "social",
+      "label": "Discord",
+      "value": "discord.gg/hotcode",
+      "href": "https://discord.gg/hotcode",
+      "note": "Join our community of builders"
+    }
+  ],
+  "changelog": {
+    "badge": "What's New",
+    "cta": {
+      "badge": "Ready to Build?",
+      "button": "Start Creating",
+      "subtitle": "Join thousands building faster with Hotcode.",
+      "title": "Turn Ideas Into Sites"
+    },
+    "subtitle": "Stay updated on the latest features and improvements.",
+    "title": "Changelog"
+  },
+  "contact": {
+    "badge": "Get in Touch",
+    "cta": {
+      "body": "Have a question? We're here to help.",
+      "button": "Contact Us",
+      "eyebrow": "Questions?",
+      "heading": "Let's Talk"
+    },
+    "errorEmail": "Please enter a valid email address.",
+    "errorEmailInvalid": "Email address is invalid.",
+    "errorMessage": "Message is required.",
+    "errorName": "Name is required.",
+    "errorSubject": "Subject is required.",
+    "errors": {
+      "emailInvalid": "Please enter a valid email.",
+      "emailRequired": "Email is required.",
+      "messageRequired": "Message cannot be empty.",
+      "messageTooShort": "Message must be at least 10 characters.",
+      "nameRequired": "Name is required.",
+      "subjectRequired": "Subject is required."
+    },
+    "faqNudgeBody": "Find answers to common questions about Hotcode.",
+    "faqNudgeCta": "Browse FAQ",
+    "faqNudgeEyebrow": "Need Quick Answers?",
+    "faqNudgeTitle": "Check Our FAQ First",
+    "faqTeaser": {
+      "badge": "Help Center",
+      "body": "Explore our documentation and FAQs for instant answers.",
+      "heading": "Self-Service Support",
+      "link": "View Help Center"
+    },
+    "form": {
+      "emailLabel": "Email",
+      "emailPlaceholder": "your@email.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us what's on your mind...",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "sendAnother": "Send Another",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "How can we help?",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "successBody": "We'll get back to you soon.",
+      "successTitle": "Message Sent!",
+      "title": "Send us a Message"
+    },
+    "formSideBody": "We typically respond within 24 hours.",
+    "formSideTitle": "We're Here to Help",
+    "hero": {
+      "badge": "Support",
+      "heading": "Get in Touch With Our Team",
+      "subtitle": "Have questions? We'd love to hear from you. Reach out anytime."
+    },
+    "heroSubtitle": "We're here to help. Reach out and let's build something amazing together.",
+    "heroTitle": "Get in Touch",
+    "info": {
+      "emailLabel": "Email",
+      "responseLabel": "Response Time",
+      "responseTime": "Within 24 hours",
+      "socialLabel": "Follow Us",
+      "title": "Contact Information"
+    },
+    "labelEmail": "Email",
+    "labelMessage": "Message",
+    "labelName": "Name",
+    "labelSubject": "Subject",
+    "placeholderEmail": "you@example.com",
+    "placeholderMessage": "Tell us what's on your mind...",
+    "placeholderName": "Your name",
+    "placeholderSubject": "How can we help?",
+    "submitCta": "Send Message",
+    "submitting": "Sending...",
+    "successBody": "Thanks for reaching out. We'll get back to you soon.",
+    "successCta": "Back to Home",
+    "successTitle": "Message Sent",
+    "tipBody": "For faster responses, include as much detail as possible.",
+    "tipTitle": "Pro Tip",
+    "topicsTitle": "What can we help with?"
+  },
+  "docs": {
+    "allsections": {
+      "title": "All Sections"
+    },
+    "api": {
+      "cta": "Explore API",
+      "subtitle": "Complete reference for integrating with Hotcode.",
+      "title": "API Reference"
+    },
+    "cta": {
+      "button": "Start Building",
+      "subtitle": "Everything you need to create your next project.",
+      "title": "Ready to Build?"
+    },
+    "hero": {
+      "badge": "Documentation",
+      "subtitle": "Learn how to build, deploy, and scale with Hotcode.",
+      "title": "Build Faster with Hotcode"
+    },
+    "popular": {
+      "title": "Popular Guides"
+    },
+    "quickstart": {
+      "subtitle": "Get up and running in minutes.",
+      "title": "Quick Start"
+    },
+    "search": {
+      "placeholder": "Search docs..."
+    },
+    "tips": {
+      "subtitle": "Best practices and tips from our team.",
+      "title": "Pro Tips"
+    }
+  },
+  "examples": {
+    "badge": "Examples",
+    "card": {
+      "viewProject": "View Project"
+    },
+    "cta": {
+      "badge": "Inspiration",
+      "button": "Explore More",
+      "subtitle": "See what others have built with Hotcode.",
+      "title": "Get Inspired"
+    },
+    "empty": "No examples found. Try adjusting your filters.",
+    "featured": {
+      "badge": "Featured",
+      "cta": "View Example",
+      "promptLabel": "Prompt",
+      "subtitle": "Clone this project and customize it for your needs.",
+      "title": "Featured Sites"
+    },
+    "hero": {
+      "subtitle": "See what's possible with AI-powered site generation",
+      "title": "Built with Hotcode"
+    }
+  },
+  "faq": {
+    "badge": "Questions?",
+    "cta": {
+      "badge": "Ready to build?",
+      "button": "Start Creating",
+      "subtitle": "Join thousands building sites in minutes, not weeks",
+      "title": "Everything you need to launch"
+    },
+    "hero": {
+      "subtitle": "Find answers to common questions about Hotcode",
+      "title": "Frequently Asked Questions"
+    }
+  },
+  "generate": {
+    "advancedOptions": "Advanced Options",
+    "badge": "AI Site Builder",
+    "clearPrompt": "Clear",
+    "ctaBadge": "Next step",
+    "ctaBtn": "Export & Launch",
+    "ctaSubtitle": "Download your site or publish directly to the web",
+    "ctaTitle": "Your site is ready",
+    "downloadBtn": "Download Site",
+    "feat1Badge": "Smart",
+    "feat1Desc": "Understands your vision and generates pixel-perfect designs",
+    "feat1Title": "AI-Powered Design",
+    "feat2Badge": "Fast",
+    "feat2Desc": "From prompt to live site in under a minute",
+    "feat2Title": "Lightning Quick",
+    "feat3Badge": "Flexible",
+    "feat3Desc": "Edit, customize, and iterate without coding",
+    "feat3Title": "Fully Editable",
+    "feat4Badge": "Professional",
+    "feat4Desc": "Production-ready code optimized for performance",
+    "feat4Title": "Enterprise Quality",
+    "featuresSubtitle": "Everything built in, nothing to configure",
+    "featuresTitle": "Powerful Features",
+    "generateBtn": "Generate Site",
+    "generatingNote": "This may take a moment",
+    "heading": "Describe your site",
+    "howSubtitle": "Three steps from idea to live website",
+    "howTitle": "How It Works",
+    "previewBtn": "Preview",
+    "progress": {
+      "analyzing": "Analyzing your vision",
+      "designing": "Designing layout",
+      "finalizing": "Finalizing site",
+      "generating": "Generating content",
+      "styling": "Applying styles"
+    },
+    "promptLabel": "Describe what you want to build",
+    "recentSubtitle": "Explore recently generated examples",
+    "recentTitle": "Recent Creations",
+    "resetBtn": "Reset",
+    "stat1Label": "Sites Generated",
+    "stat2Label": "Time Saved",
+    "stat3Label": "Happy Builders",
+    "stat4Label": "Time Saved",
+    "stat4Value": "10x Faster",
+    "step1Desc": "Import your design files or start from scratch with our builder.",
+    "step1Title": "Connect Your Design",
+    "step2Desc": "Adjust styles, add interactions, and set up your site logic.",
+    "step2Title": "Customize & Configure",
+    "step3Desc": "Publish your site live with one click—no coding required.",
+    "step3Title": "Deploy Instantly",
+    "styleLabel": "Styles",
+    "subheading": "Build production-ready websites in minutes, not weeks.",
+    "techLabel": "Tech Stack",
+    "tryExample": "Try Example",
+    "viewAll": "View All"
+  },
+  "pricing": {
+    "badge": "Simple Pricing",
+    "comparisonFeature": "Features",
+    "comparisonSubtitle": "Choose the plan that fits your needs.",
+    "comparisonTitle": "Compare Plans",
+    "ctaBadge": "Ready to Build?",
+    "ctaButton": "Get Started Free",
+    "ctaSubtitle": "No credit card required. Start building today.",
+    "ctaTitle": "Start Creating Your Site",
+    "faqBadge": "Questions?",
+    "faqSubtitle": "Find answers to common questions about our plans.",
+    "faqTitle": "Frequently Asked Questions",
+    "faqViewAll": "View All FAQs",
+    "heroSubtitle": "Transparent pricing that scales with your ambitions.",
+    "heroTitle": "Plans for Every Creator",
+    "tierFree": "Free",
+    "tierPro": "Pro",
+    "tierScale": "Scale",
+    "tierStarter": "Starter",
+    "viewAllPlans": "View All Plans"
+  },
+  "projects": {
+    "ctaBadge": "Get Started",
+    "ctaBody": "Create your first site and join thousands of creators building with Hotcode.",
+    "ctaButton": "Create New Project",
+    "ctaHeading": "Ready to Build?",
+    "emptyAction": "Create Project",
+    "emptyBody": "Start building your next website in seconds.",
+    "emptyTitle": "No Projects Yet",
+    "heading": "Projects",
+    "newProject": "New Project",
+    "searchPlaceholder": "Search projects...",
+    "sortCreated": "Created",
+    "sortName": "Name",
+    "sortUpdated": "Updated",
+    "subheading": "Manage and organize all your sites in one place."
+  }
+}
